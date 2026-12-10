@@ -16,7 +16,7 @@ To write a YACC program to recognize a valid variable which starts with a letter
 8.	Enter a statement as input and the valid variables are identified as output.
 # PROGRAM
 L FILE:
-```
+```c
 %{
 #include "y.tab.h"
 #include <string.h>
@@ -34,7 +34,7 @@ int yywrap() {
 
 ```
 Y FILE:
-```
+```c
 %{
 #include <stdio.h>
 #include <stdlib.h>
